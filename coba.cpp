@@ -11,5 +11,7 @@ int main ()
 
     //menampilkan isi string
     cout << "Abra" << endl;
- 
+   //menampilkan isi integer
+    cout << 78 << endl; 
+  
 }
