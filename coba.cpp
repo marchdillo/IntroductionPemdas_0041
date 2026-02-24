@@ -6,5 +6,8 @@ int main ()
 {
     //deklarasi variabel
     int umur;
-   
+    //memberi nilai pada variabel
+    umur = 20;
+
+  
 }
