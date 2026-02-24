@@ -9,5 +9,7 @@ int main ()
     //memberi nilai pada variabel
     umur = 20;
 
-  
+    //menampilkan isi string
+    cout << "Abra" << endl;
+ 
 }
