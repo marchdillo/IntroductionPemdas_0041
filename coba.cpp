@@ -13,5 +13,6 @@ int main ()
     cout << "Abra" << endl;
    //menampilkan isi integer
     cout << 78 << endl; 
-  
+   //menampilkan isi variabel
+    cout << umur << endl;
 }
